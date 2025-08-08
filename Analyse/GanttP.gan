@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2025-08-02" view-index="0" gantt-divider-location="243" resource-divider-location="278" version="3.3.3300" locale="fr_FR">
+    <description/>
+    <view zooming-state="default:1" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="63" order="0"/>
+        <field id="tpd4" name="Date de début" width="89" order="1"/>
+        <field id="tpd5" name="Date de fin" width="90" order="2"/>
+        <field id="tpd15" name="Notes" width="20" order="3"/>
+        <option id="taskLabelUp" value="name"/>
+        <option id="taskLabelDown" value="resources"/>
+        <option id="taskLabelRight" value="length"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <timeline><![CDATA[0]]></timeline>
+        <option id="color.recent"><![CDATA[#ccffff #f4f4f4 #ccffcc #33ff00]]></option>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="199" order="0"/>
+        <field id="1" name="Rôle par défaut" width="75" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="cefd8d595a24436db1f4468e8bfcaecf" name="Analyse et conception" color="#ccffff" meeting="false" start="2025-08-04" duration="3" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true">
+            <depend id="1" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="1" uid="a5cb9ee4af79422682532ceb8ea1ce31" name="Modelisation UML" color="#ccffff" meeting="false" start="2025-08-07" duration="2" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true">
+            <depend id="2" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="2" uid="ec1565df401c405aa8a2d920ef1a9bec" name="Structure du projet" color="#ccffff" meeting="false" start="2025-08-11" duration="3" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true">
+            <depend id="3" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="3" uid="b7894f1bba3140ccbdd7b44c71516bee" name="Implementation Backend" color="#33ff00" meeting="false" start="2025-08-14" duration="10" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true">
+            <depend id="4" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="4" uid="49777bc6ecbb49888c1bfb39e2c9e379" name="Geolocalisation + Timer" color="#ccffff" meeting="false" start="2025-08-28" duration="6" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true">
+            <depend id="5" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="5" uid="f161713eab944e24af98ef8aebbd37c6" name="Frontend" color="#33ff00" meeting="false" start="2025-09-05" duration="10" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true">
+            <depend id="6" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="6" uid="6a0b7ae07af74ed38f5cf9c175a09c6b" name="Export PDF/Excel + Dashboard" color="#ccffff" meeting="false" start="2025-09-19" duration="4" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true">
+            <depend id="7" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="7" uid="35d7a259296b4fa98d74244e15814c67" name="Tests et correction" color="#ccffff" meeting="false" start="2025-09-25" duration="4" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true">
+            <depend id="8" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="8" uid="8210c1b575e24c4b99487f25b7e43235" name="Documentation" color="#ccffff" meeting="false" start="2025-10-01" duration="2" complete="0" thirdDate="2025-08-06" thirdDate-constraint="0" expand="true"/>
+    </tasks>
+    <resources>
+        <resource id="0" name="Analyse des besoins" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>

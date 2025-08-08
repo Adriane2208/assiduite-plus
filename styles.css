@@ -1,0 +1,253 @@
+:root {
+  --primary-color: #1a237e;        /* Bleu foncé */
+  --accent-color: #fdd835;         /* Jaune vif */
+  --light-bg: #f3f4f6;
+  --light-accent: #fffde7;         /* Jaune très clair / presque blanc */
+  --dark-text: #212121;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark-text);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+/* Navbar responsive : vertical menu sur petits écrans */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+.nav-link {
+  color: var(--white);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--accent-color);
+}
+
+/* Bannière (pleine page) */
+.banner {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: url('ban.jpg') no-repeat center center;
+  background-size: cover;
+  overflow: hidden;
+  color: var(--white);
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.3); /* voile sombre */
+  backdrop-filter: blur(2px);       /* flou léger */
+  -webkit-backdrop-filter: blur(2px);
+  z-index: 0;
+}
+
+.banner-text {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  padding: 0 20px;
+}
+
+.banner-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.banner-text p {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  color: var(--white);
+}
+
+/* Responsive bannière texte */
+@media (max-width: 768px) {
+  .banner-text h1 {
+    font-size: 2rem;
+  }
+  .banner-text p {
+    font-size: 1rem;
+  }
+}
+
+/* Bouton */
+.btn {
+  display: inline-block;
+  background-color: var(--accent-color);
+  color: var(--dark-text);
+  padding: 0.8rem 2rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #fbc02d; /* jaune foncé au hover */
+}
+
+/* Footer */
+.footer {
+  background-color: var(--primary-color);
+  color: var(--white);
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* Formulaires - container */
+.form-container {
+  max-width: 400px;
+  margin: 4rem auto;
+  background-color: var(--light-accent); /* Jaune très clair */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+  /* Colonne verticale */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Titre formulaire */
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Labels au-dessus des inputs */
+form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+/* Inputs, selects */
+form input,
+form select {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Focus */
+form input:focus,
+form select:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+/* Boutons full width, arrondis */
+form button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 25px;
+  background-color: var(--accent-color);
+  border: none;
+  color: var(--dark-text);
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #fbc02d;
+}
+
+/* Responsive formulaires */
+@media (max-width: 768px) {
+  .form-container {
+    margin: 2rem 1rem;
+    padding: 1.5rem;
+  }
+}
+
+/* Texte sensibilisation bannière */
+.sensibilisation {
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--white);
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+  min-height: 1.5em; /* pour éviter saut vertical quand texte change */
+}
+/* Styles uniquement pour les pages de formulaire */
+body.form-page {
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('ban.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: var(--dark-text);
+}
+
+/* Voile semi-transparent flou sur le fond */
+body.form-page::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 0;
+}
+
+/* Formulaire au-dessus du voile */
+body.form-page .form-container {
+  position: relative;
+  z-index: 1;
+  max-width: 400px;
+  margin: 4rem auto;
+  background-color: var(--light-accent);
+  padding: 2rem;
+  border-radius: 20px; /* arrondi */
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Garde le reste de ton CSS pour bouton, nav, etc., inchangé */

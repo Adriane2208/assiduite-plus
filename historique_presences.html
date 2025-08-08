@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historique des Présences</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Historique des Présences</h2>
+        <div class="filters">
+            <input type="text" placeholder="Nom de l'étudiant">
+            <input type="date">
+            <input type="text" placeholder="Cours">
+            <select>
+                <option value="">Statut</option>
+                <option value="present">Présent</option>
+                <option value="absent">Absent</option>
+                <option value="justifie">Justifié</option>
+            </select>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Étudiant</th>
+                    <th>Date</th>
+                    <th>Cours</th>
+                    <th>Statut</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Adriane NGOUABE</td>
+                    <td>2025-08-01</td>
+                    <td>Programmation Kotlin</td>
+                    <td>Présent</td>
+                </tr>
+                <tr>
+                    <td>Ulrich NGANSI</td>
+                    <td>2025-08-01</td>
+                    <td>Algorithmique</td>
+                    <td>Absent</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
